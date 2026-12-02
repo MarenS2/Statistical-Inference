@@ -1,7 +1,7 @@
 ## Quiz 1
 # Question 1
 paub <- 0.17
-pa <- 0.12
+pa <- 0.12 
 panb <- 0.06
 
 pb <- paub + panb - pa
